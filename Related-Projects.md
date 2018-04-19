@@ -90,6 +90,21 @@ Links:
 * ["OCR++: A Robust Framework For Information Extraction from Scholarly Articles" (2016)](https://arxiv.org/abs/1609.06423)
 * [project](http://www.cnergres.iitkgp.ac.in/OCR++/home/)
 
+### PdfAct
+
+* Input: PDF
+* Output: XML
+* Model:
+* Scope: Paragraph?
+* Language: Java
+* Activity: Active
+* License: Apache 2.0
+
+Links:
+
+* [GitHub](https://github.com/ad-freiburg/pdfact) [icecite](https://github.com/ckorzen/icecite)
+* [pdf-text-extraction-benchmark](https://github.com/ckorzen/pdf-text-extraction-benchmark)
+
 ### meTypeset
 
 * Input: Word .docx
