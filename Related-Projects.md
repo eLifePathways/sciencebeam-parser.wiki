@@ -60,6 +60,34 @@ Links:
 
 * [GitHub](https://github.com/CeON/CERMINE)
 
+### Science Parse V1
+
+* Input: PDF
+* Output: JSON
+* Model: CRF (ML)
+* Scope: Title, Authors, Abstract, References
+* Language: Scala / Java
+* Activity: Deprecated (but still running, see Science Parse V2)
+* License: Apache 2.0
+
+Links:
+
+* [GitHub](https://github.com/allenai/science-parse)
+
+### Science Parse V2
+
+* Input: PDF
+* Output: JSON
+* Model: BiLSTM (ML)
+* Scope: Title, Authors, References (may be extended in the future)
+* Language: Python
+* Activity: Active
+* License: Apache 2.0
+
+Links:
+
+* [GitHub](https://github.com/allenai/spv2)
+
 ### ContentMine pdf2xml
 
 * Input: SVG (PDF converted using https://bitbucket.org/petermr/pdf2svg)
