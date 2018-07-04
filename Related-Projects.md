@@ -8,7 +8,7 @@ Use the multiple tools to produce output (as is ScienceBeam itself).
 
 ### PKP OTS
 
-* Input: Doc (Word)
+* Input: Doc (Word) or PDF
 * Output: JATS XML
 * Scope: References
 * Activity: Active
