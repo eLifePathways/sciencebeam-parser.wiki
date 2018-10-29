@@ -219,6 +219,20 @@ Links:
 * [GitHub](https://github.com/CrossRef/pdfextract)
 * [Labs post](https://www.crossref.org/labs/pdfextract/)
 
+### Arxiv Vanity / Engrafo
+
+* Input: LaTeX
+* Output: HTML
+* Model:
+* Scope:
+* Activity: Active
+* License: Apache 2.0
+
+Links:
+
+* [Arxiv Vanity](https://github.com/arxiv-vanity/arxiv-vanity)
+* [Engrafo](https://github.com/arxiv-vanity/engrafo)
+
 ## Low-level PDF Extraction
 
 * [pdf2svg](https://github.com/scraperwiki/pdf2svg)
