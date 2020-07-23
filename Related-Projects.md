@@ -90,7 +90,7 @@ Links:
 
 ### ContentMine pdf2xml
 
-* Input: SVG (PDF converted using https://bitbucket.org/petermr/pdf2svg)
+* Input: SVG (PDF converted using [pdf2svg](https://bitbucket.org/petermr/pdf2svg))
 * Output: XML
 * Model: Rule based?
 * Scope: Full Text (focus on Tables?), a number of sub-projects
