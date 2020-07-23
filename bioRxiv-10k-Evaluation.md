@@ -11,7 +11,7 @@ We are using [ScienceBeam Judge](https://github.com/elifesciences/sciencebeam-ju
 
 ## Evaluation Results
 
-The fields are evaluated as (see ScienceBeam Judge evaluation):
+The fields are evaluated as (see [ScienceBeam Judge evaluation](https://github.com/elifesciences/sciencebeam-judge/blob/develop/docs/evaluation.md)):
 
 * Single text value: title, abstract, first author name, first reference text
 * Partial set: authors, affiliations
