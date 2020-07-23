@@ -11,8 +11,6 @@ We are using [ScienceBeam Judge](https://github.com/elifesciences/sciencebeam-ju
 
 ## Evaluation Results
 
-For most iterations we are evaluating on a smaller subset of test documents. This is due to the compute resources required for the end-to-end document conversion and evaluation. A smaller subset already provides us with good indicative results, but shouldn’t be treated as final reported scores.
-
 The fields are evaluated as (see ScienceBeam Judge evaluation):
 
 * Single text value: title, abstract, first author name, first reference text
