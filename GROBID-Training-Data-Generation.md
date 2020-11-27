@@ -43,4 +43,6 @@ We currently have implementations for the following GROBID models:
 
 * Segmentation
 * Header
+* Affiliation-Address
 * Reference-Segmenter
+* Reference / Citation
