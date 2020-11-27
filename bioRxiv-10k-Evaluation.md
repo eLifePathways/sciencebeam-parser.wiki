@@ -21,22 +21,11 @@ For each text, the edit or [Levenshtein distance](https://en.wikipedia.org/wiki/
 
 The following models were tested:
 
-* [GROBID](https://github.com/kermitt2/grobid) 0.6.0
-* ScienceBeam (with default models)
-* [ScienceBeam (0.0.4 DL Wapiti)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv)
-* [ScienceBeam (0.0.4 DL No Word Embeddings)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv)
-* [ScienceBeam (0.0.4 DL GloVe 6B 50d)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv): small word embeddings
-* ScienceBeam (DL GloVe 6B 500d): large word embeddings
+* [GROBID](https://github.com/kermitt2/grobid) 0.6.1
+* [ScienceBeam (0.0.7 DL No Word Embeddings, Wapiti Reference / Citation model)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv)
 
-Note: ScienceBeam here refers to [variation of GROBID](https://github.com/elifesciences/grobid) that can handle vertical line numbers on the left. It will also be [trained on bioRxiv](https://github.com/elifesciences/sciencebeam-grobid-biorxiv), except for the default models.
+Note: ScienceBeam here refers to [variation of GROBID](https://github.com/elifesciences/grobid), that has been [trained on bioRxiv](https://github.com/elifesciences/sciencebeam-grobid-biorxiv).
 
-![ScienceBeam Evaluation Summary bioRxiv 10k test](images/ScienceBeam-evaluation-summary-biorxiv-10k-test.png)
+![ScienceBeam Evaluation Summary bioRxiv 10k test](images/ScienceBeam-evaluation-summary-biorxiv-10k-test-v0.0.7.png)
 
 <br/><sub>Caption: Evaluation results on [bioRxiv 10k test dataset](https://doi.org/10.5281/zenodo.3873702) (1997 documents, 3 documents failed to process for all of the models).</sub>
-
-Potential interpretation of the results:
-
-* Our ScienceBeam GROBID version that handles line numbers already improves the results ([work is in progress to handle that in GROBID](https://github.com/kermitt2/pdfalto/pull/93))
-* Training re-trained Wapiti models further improve the results
-* The Deep Learning models generally outperform the Wapiti models (using the same training data)
-* The difference between the Deep Learning models is not conclusive. I.e. in some but not all fields the extraction is better with the larger word embeddings. In this example, using no word embeddings appear to be slightly better than small word embeddings. More tests are required to investigate that further.
