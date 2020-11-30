@@ -5,6 +5,21 @@
 
 [We prepared and shared a CC-BY 4.0 subset of the bioRxiv data for training and evaluation purposes](https://doi.org/10.5281/zenodo.3873702). For evaluation we will be using the test dataset.
 
+The XML, in particular around references, contain inconsistencies or errors. Some of those errors have been fixed automatically (based on the XML file itself only).
+
+Some of the fixes to the XML (see [fix_jats_xml.py](https://github.com/elifesciences/sciencebeam-trainer-grobid-tools/blob/v0.0.13/sciencebeam_trainer_grobid_tools/fix_jats_xml.py)):
+
+* validate DOI, PMID, PMCID, PII (remove or fix annotation where not valid)
+* add missing DOI, PMID, PMCID, PII, external links (existing annotation will always be preferred, if valid)
+* remove PMCID from reference article titles
+* remove surrounding quotes
+
+The revised XML files are available here:
+
+* [2020-09-29-fixed-xml-train-6000-v0.0.13.zip](https://github.com/elifesciences/sciencebeam-datasets/releases/download/v0.0.1/2020-09-29-fixed-xml-train-6000-v0.0.13.zip)
+* [2020-09-29-fixed-xml-validation-2000-v0.0.13.zip](https://github.com/elifesciences/sciencebeam-datasets/releases/download/v0.0.1/2020-09-29-fixed-xml-validation-2000-v0.0.13.zip)
+* [2020-09-29-fixed-xml-test-2000-v0.0.13.zip](https://github.com/elifesciences/sciencebeam-datasets/releases/download/v0.0.1/2020-09-29-fixed-xml-test-2000-v0.0.13.zip)
+
 ## ScienceBeam Judge
 
 We are using [ScienceBeam Judge](https://github.com/elifesciences/sciencebeam-judge) as an evaluation tool for XML conversion. The evaluation method is based on [GROBID’s End-to-End evaluation](https://github.com/kermitt2/grobid/blob/master/doc/End-to-end-evaluation.md). It [extends the evaluation](https://github.com/elifesciences/sciencebeam-judge/blob/develop/docs/evaluation.md) by allowing it to handle lists or sets in a different way. ScienceBeam Judge comes with JATS and TEI XML field mappings, which allows it to directly evaluate the GROBID TEI output based on the JATS XML.
