@@ -43,4 +43,4 @@ Note: ScienceBeam here refers to [variation of GROBID](https://github.com/elifes
 
 ![ScienceBeam Evaluation Summary bioRxiv 10k test](images/ScienceBeam-evaluation-summary-biorxiv-10k-test-v0.0.7.png)
 
-<br/><sub>Caption: Evaluation results on [bioRxiv 10k test dataset](https://doi.org/10.5281/zenodo.3873702) (1997 documents, 3 documents failed to process for all of the models).</sub>
+<br/><sub>Caption: Evaluation results on [bioRxiv 10k test dataset](https://doi.org/10.5281/zenodo.3873702) (1997 documents, 3 documents failed to process for all of the models). Using the revised XML v0.0.13 (see above)</sub>
