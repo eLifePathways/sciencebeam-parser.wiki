@@ -36,11 +36,13 @@ For each text, the edit or [Levenshtein distance](https://en.wikipedia.org/wiki/
 
 The following models were tested:
 
-* [GROBID](https://github.com/kermitt2/grobid) 0.6.1
-* [ScienceBeam (0.0.7 DL No Word Embeddings, Wapiti Reference / Citation model)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv)
+* [GROBID](https://github.com/kermitt2/grobid) 0.6.2
+* [ScienceBeam (0.0.8 DL No Word Embeddings, Wapiti Reference / Citation model)](https://github.com/elifesciences/sciencebeam-grobid-biorxiv)
 
 Note: ScienceBeam here refers to [variation of GROBID](https://github.com/elifesciences/grobid), that has been [trained on bioRxiv](https://github.com/elifesciences/sciencebeam-grobid-biorxiv).
 
-![ScienceBeam Evaluation Summary bioRxiv 10k test](images/ScienceBeam-evaluation-summary-biorxiv-10k-test-v0.0.7.png)
+![ScienceBeam Evaluation Summary bioRxiv 10k test (title, abstract, affiliations, sections, figures and tables)](images/ScienceBeam-evaluation-summary-biorxiv-10k-test-v0.0.8-title-abstract-aff-section-figure-table.png)
 
-<br/><sub>Caption: Evaluation results on [bioRxiv 10k test dataset](https://doi.org/10.5281/zenodo.3873702) (1997 documents, 3 documents failed to process for all of the models). Using the revised XML v0.0.13 (see above)</sub>
+![ScienceBeam Evaluation Summary bioRxiv 10k test (references)](images/ScienceBeam-evaluation-summary-biorxiv-10k-test-v0.0.8-references.png)
+
+<br/><sub>Caption: Evaluation results on [bioRxiv 10k test dataset](https://doi.org/10.5281/zenodo.3873702) (1998 documents, 2 documents failed to process for all of the models). Using the revised XML v0.0.13 (see above)</sub>
