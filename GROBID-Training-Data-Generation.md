@@ -46,3 +46,6 @@ We currently have implementations for the following GROBID models:
 * Affiliation-Address
 * Reference-Segmenter
 * Reference / Citation
+* FullText
+* Figure (label and caption)
+* Table (label and caption)
